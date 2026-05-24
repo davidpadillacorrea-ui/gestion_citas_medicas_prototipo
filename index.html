@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CitasMed | Prototipo Web</title>
+  <meta name="description" content="Prototipo web para la gestión y control de citas médicas bajo enfoque de Diseño Centrado en el Usuario." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+  <header class="topbar" role="banner">
+    <div class="brand" aria-label="MedAgenda UX">
+      <span class="brand-icon" aria-hidden="true">+</span>
+      <div>
+        <strong>CitasMed</strong>
+        <small>Prototipo web para control de citas médicas</small>
+      </div>
+    </div>
+    <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="navMenu">Menú</button>
+    <nav id="navMenu" class="nav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#paciente">Paciente</a>
+      <a href="#administrativo">Administrativo</a>
+      <a href="#evaluacion">Evaluación</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero section-grid">
+      <div class="hero-copy">
+        <span class="tag">Prototipo web</span>
+        <h1>Gestión inteligente de citas médicas para pacientes y administrativos.</h1>
+        <p>Agenda, confirma, reporgrama y controla tus citas medicas desde un solo lugar, facil, rapido y seguro.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#paciente">Agendar una cita</a>
+          <a class="secondary-btn" href="#administrativo">Ver control administrativo</a>
+          <div class="hero-illustration" aria-label="Ilustración de gestión de citas médicas">
+  <div class="illustration-bg">
+    
+    <div class="patient-character">
+      <div class="patient-head"></div>
+      <div class="patient-hair"></div>
+      <div class="patient-body"></div>
+      <div class="phone"></div>
+    </div>
+
+    <div class="calendar-card">
+      <div class="calendar-top"></div>
+      <div class="calendar-rings">
+        <span></span>
+        <span></span>
+      </div>
+      <div class="calendar-grid">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div class="calendar-check">✓</div>
+    </div>
+
+    <div class="doctor-character">
+      <div class="doctor-head"></div>
+      <div class="doctor-hair"></div>
+      <div class="doctor-body"></div>
+      <div class="stethoscope"></div>
+      <div class="laptop"></div>
+    </div>
+
+    <div class="floating-badge heart">♥</div>
+    <div class="floating-badge user">●</div>
+  </div>
+</div>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="Resumen del prototipo">
+        <aside class="hero-smart-card" aria-label="Panel de atención rápida">
+  <div class="smart-main-card">
+    <div class="smart-icon" aria-hidden="true">⏱</div>
+
+    <div>
+      <span class="smart-label">Próxima cita disponible</span>
+      <h2>Hoy · 10:30 a. m.</h2>
+      <p>Medicina general con confirmación inmediata.</p>
+    </div>
+  </div>
+
+  <div class="smart-stats">
+    <article class="smart-stat">
+      <span>Tiempo estimado</span>
+      <strong>2 min</strong>
+      <small>Para agendar</small>
+    </article>
+
+    <article class="smart-stat">
+      <span>Disponibilidad</span>
+      <strong>18</strong>
+      <small>Franjas hoy</small>
+    </article>
+
+    <article class="smart-stat">
+      <span>No asistencia</span>
+      <strong>8%</strong>
+      <small>Meta menor a 10%</small>
+    </article>
+  </div>
+
+  <div class="quick-actions-panel">
+    <h3>Accesos rápidos</h3>
+
+    <div class="quick-actions-grid">
+      <button class="quick-action" data-target="#paciente">
+        <span>📅</span>
+        Agendar cita
+      </button>
+
+      <button class="quick-action" data-target="#administrativo">
+        <span>📊</span>
+        Ver agenda
+      </button>
+
+      <button class="quick-action" data-target="#evaluacion">
+        <span>✅</span>
+        Evaluar prototipo
+      </button>
+    </div>
+  </div>
+
+  <div class="flow-preview">
+    <h3>Agenda tu cita en 3 pasos</h3>
+
+    <div class="flow-steps">
+      <div class="flow-step active">
+        <span>1</span>
+        <p>Elige especialidad</p>
+      </div>
+
+      <div class="flow-line"></div>
+
+      <div class="flow-step">
+        <span>2</span>
+        <p>Selecciona horario</p>
+      </div>
+
+      <div class="flow-line"></div>
+
+      <div class="flow-step">
+        <span>3</span>
+        <p>Confirma tu cita</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="trust-message">
+    <div class="trust-icon" aria-hidden="true">🔒</div>
+    <div>
+      <strong>Información segura y organizada</strong>
+      <p>El sistema facilita el control de citas, reduce errores y mejora la experiencia del paciente.</p>
+    </div>
+  </div>
+</aside>
+    </section>
+
+    <section class="benefits-strip" aria-label="Beneficios principales del sistema">
+  <article class="benefit-item">
+    <div class="benefit-icon">☺</div>
+    <div>
+      <h3>Fácil de usar</h3>
+      <p>Interfaz intuitiva y clara</p>
+    </div>
+  </article>
+
+  <article class="benefit-item">
+    <div class="benefit-icon">◷</div>
+    <div>
+      <h3>Ahorra tiempo</h3>
+      <p>Agenda en pocos pasos</p>
+    </div>
+  </article>
+
+  <article class="benefit-item">
+    <div class="benefit-icon">🔔</div>
+    <div>
+      <h3>Notificaciones</h3>
+      <p>Recordatorios automáticos</p>
+    </div>
+  </article>
+
+  <article class="benefit-item">
+    <div class="benefit-icon">🛡</div>
+    <div>
+      <h3>Más control</h3>
+      <p>Información organizada</p>
+    </div>
+  </article>
+</section>
+
+    <section id="paciente" class="section split" aria-labelledby="paciente-title">
+      <div>
+        <span class="tag">Flujo principal</span>
+        <h2 id="paciente-title">Reserva de cita para paciente</h2>
+        <p>El usuario elige especialidad, profesional, fecha y hora. El sistema confirma la cita y entrega un resumen claro.</p>
+        <div class="patient-progress" aria-label="Progreso del proceso de reserva">
+  <div class="progress-step active">
+    <span>1</span>
+    <p>Especialidad</p>
+  </div>
+
+  <div class="progress-line active"></div>
+
+  <div class="progress-step active">
+    <span>2</span>
+    <p>Profesional</p>
+  </div>
+
+  <div class="progress-line active"></div>
+
+  <div class="progress-step active">
+    <span>3</span>
+    <p>Fecha y hora</p>
+  </div>
+
+  <div class="progress-line"></div>
+
+  <div class="progress-step">
+    <span>4</span>
+    <p>Confirmación</p>
+  </div>
+</div>
+        <form class="appointment-form" aria-label="Formulario de reserva de cita médica">
+          <label>Especialidad
+            <select id="specialty">
+              <option>Medicina general</option>
+              <option>Nutrición</option>
+              <option>Psicología</option>
+              <option>Control de obesidad</option>
+            </select>
+          </label>
+          <label>Profesional
+            <select id="doctor">
+              <option>Dra. Laura Méndez</option>
+              <option>Dr. Carlos Torres</option>
+              <option>Dra. Natalia Ríos</option>
+            </select>
+          </label>
+          <label>Fecha
+            <input type="date" id="date" />
+          </label>
+        </form>
+        <div class="time-selector" role="group" aria-label="Horarios disponibles">
+          <button class="time active" data-time="08:30 a. m.">08:30</button>
+          <button class="time" data-time="10:00 a. m.">10:00</button>
+          <button class="time" data-time="02:30 p. m.">14:30</button>
+          <button class="time" data-time="04:00 p. m.">16:00</button>
+        </div>
+        <button id="confirmBtn" class="primary-btn full">Confirmar cita</button>
+      </div>
+      <aside class="phone-frame" aria-label="Vista móvil simulada del resumen de la cita">
+        <div class="phone-header">Mi cita</div>
+        <div class="phone-body">
+          <div class="avatar" aria-hidden="true">DP</div>
+          <h3 id="summarySpecialty">Medicina general</h3>
+          <p id="summaryDoctor">Dra. Laura Méndez</p>
+          <div class="info-list">
+            <span>Fecha <b id="summaryDate">Seleccionar fecha</b></span>
+            <span>Hora <b id="summaryTime">08:30 a. m.</b></span>
+            <span>Estado <b class="badge success">Preconfirmada</b></span>
+          </div>
+          <div class="notice">Recibirás recordatorio 24 horas antes por correo o WhatsApp institucional.</div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="administrativo" class="section" aria-labelledby="admin-title">
+      <div class="section-header">
+        <span class="tag">Control interno</span>
+        <h2 id="admin-title">Panel administrativo de agenda</h2>
+        <p>Vista para confirmar citas, detectar cancelaciones, revisar estados y priorizar atención.</p>
+        <div class="operation-status">
+  <article class="status-card status-good">
+    <div class="status-icon">●</div>
+    <div>
+      <h3>Agenda estable</h3>
+      <p>La mayoría de citas se encuentran confirmadas.</p>
+    </div>
+  </article>
+
+  <article class="status-card status-warning">
+    <div class="status-icon">●</div>
+    <div>
+      <h3>Pendientes por gestionar</h3>
+      <p>Existen citas que requieren confirmación administrativa.</p>
+    </div>
+  </article>
+
+  <article class="status-card status-info">
+    <div class="status-icon">●</div>
+    <div>
+      <h3>Control de ausentismo</h3>
+      <p>La no asistencia se mantiene dentro de la meta definida.</p>
+    </div>
+  </article>
+</div>
+      </div>
+      <div class="dashboard">
+     <div class="admin-kpi-grid" aria-label="Resumen de estados de citas">
+  <article class="admin-kpi-card confirmed">
+    <div class="admin-kpi-icon">✓</div>
+    <div class="admin-kpi-info">
+      <span>Confirmadas</span>
+      <strong>36</strong>
+      <small>Citas listas para atención</small>
+    </div>
+  </article>
+
+  <article class="admin-kpi-card pending">
+    <div class="admin-kpi-icon">!</div>
+    <div class="admin-kpi-info">
+      <span>Pendientes</span>
+      <strong>6</strong>
+      <small>Requieren confirmación</small>
+    </div>
+  </article>
+
+  <article class="admin-kpi-card cancelled">
+    <div class="admin-kpi-icon">×</div>
+    <div class="admin-kpi-info">
+      <span>Canceladas</span>
+      <strong>3</strong>
+      <small>Con motivo registrado</small>
+    </div>
+  </article>
+
+  <article class="admin-kpi-card rescheduled">
+    <div class="admin-kpi-icon">↻</div>
+    <div class="admin-kpi-info">
+      <span>Reprogramadas</span>
+      <strong>5</strong>
+      <small>Asignadas a nueva fecha</small>
+    </div>
+  </article>
+</div>
+      </div>
+      <div class="table-wrap" role="region" aria-label="Tabla de citas médicas" tabindex="0">
+        <div class="admin-tools">
+  <div class="search-box">
+    <span>🔎</span>
+    <input 
+      type="text" 
+      id="appointmentSearch" 
+      placeholder="Buscar paciente, especialidad o estado..."
+      aria-label="Buscar cita"
+    >
+  </div>
+
+  <div class="filter-buttons" aria-label="Filtros de estado de citas">
+    <button class="filter-btn active" data-filter="todas">Todas</button>
+    <button class="filter-btn" data-filter="confirmada">Confirmadas</button>
+    <button class="filter-btn" data-filter="pendiente">Pendientes</button>
+    <button class="filter-btn" data-filter="reprogramada">Reprogramadas</button>
+    <button class="filter-btn" data-filter="cancelada">Canceladas</button>
+  </div>
+</div>
+        <table>
+          <thead>
+            <tr><th>Paciente</th><th>Especialidad</th><th>Hora</th><th>Estado</th><th>Acción</th></tr>
+          </thead>
+          <tbody>
+            <tr data-status="confirmada">
+  <td>Ana Pérez</td>
+  <td>Medicina general</td>
+  <td>08:30</td>
+  <td><span class="badge success">confirmada</span></td>
+  <td><button class="small-btn">Ver detalle</button></td>
+</tr>
+
+<tr data-status="pendiente">
+  <td>Jorge Díaz</td>
+  <td>Nutrición</td>
+  <td>10:00</td>
+  <td><span class="badge warning">pendiente</span></td>
+  <td><button class="small-btn">Confirmar cita</button></td>
+</tr>
+
+<tr data-status="reprogramada">
+  <td>María Gómez</td>
+  <td>Psicología</td>
+  <td>14:30</td>
+  <td><span class="badge neutral">reprogramada</span></td>
+  <td><button class="small-btn">Reprogramar</button></td>
+</tr>
+
+<tr data-status="cancelada">
+  <td>Luis Rojas</td>
+  <td>Control de obesidad</td>
+  <td>16:00</td>
+  <td><span class="badge danger">cancelada</span></td>
+  <td><button class="small-btn">Ver motivo</button></td>
+</tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="evaluacion" class="section split" aria-labelledby="evaluacion-title">
+      <div>
+        <span class="tag">Validación DCU</span>
+        <h2 id="evaluacion-title">Métodos de evaluación del prototipo</h2>
+        <ul class="check-list">
+          <li>Prueba de tarea: reservar una cita en menos de 3 minutos.</li>
+          <li>Evaluación heurística: visibilidad del estado, consistencia y prevención de errores.</li>
+          <li>Checklist de accesibilidad: contraste, teclado, etiquetas y mensajes claros.</li>
+          <li>Entrevista breve: claridad, confianza y percepción de facilidad.</li>
+        </ul>
+      </div>
+      <div class="evaluation-card">
+        <h3>Indicadores sugeridos</h3>
+        <div class="progress-item"><span>Tasa de éxito</span><div><i style="width: 90%"></i></div><b>90%</b></div>
+        <div class="progress-item"><span>Errores críticos</span><div><i style="width: 20%"></i></div><b>Bajo</b></div>
+        <div class="progress-item"><span>Satisfacción</span><div><i style="width: 86%"></i></div><b>4.3/5</b></div>
+        <p>Los datos son simulados para mostrar cómo se reportaría una evaluación académica del prototipo.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">Cita confirmada correctamente.</div>
+
+  <footer>
+    <p>Prototipo académico - Ingeniería de Software - Gestión de control de citas médicas.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
